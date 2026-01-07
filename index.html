@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>할 일 앱</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <h1>할 일 목록</h1>
+        <p class="subtitle">할 일을 추가하고, 수정하고, 삭제해 보세요.</p>
+      </header>
+
+      <section class="todo-input-section">
+        <form id="todo-form">
+          <input
+            type="text"
+            id="todo-input"
+            placeholder="새 할 일을 입력한 뒤 Enter 또는 추가 버튼을 눌러주세요"
+            autocomplete="off"
+          />
+          <button type="submit" class="btn primary">추가</button>
+        </form>
+      </section>
+
+      <section class="todo-list-section">
+        <ul id="todo-list" class="todo-list"></ul>
+        <p id="empty-message" class="empty-message">
+          아직 할 일이 없습니다. 상단 입력창에서 첫 번째 할 일을 추가해 보세요!
+        </p>
+      </section>
+    </div>
+
+    <!-- Firebase + 앱 스크립트 (ES 모듈) -->
+    <script type="module" src="script.js"></script>
+  </body>
+  </html>
+
+
